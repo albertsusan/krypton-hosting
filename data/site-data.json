@@ -1,0 +1,355 @@
+{
+  "settings": {
+    "brand": "Krypton Hosting",
+    "tagline": "Power Your World. Host Without Limits.",
+    "panelUrl": "https://panel.kryptonhosting.bond/",
+    "discordUrl": "https://discord.gg/ANcSUQnEWF",
+    "announcement": "",
+    "homeTitle": "Hosting built for what’s next.",
+    "homeDescription": "Power your Minecraft server, VPS and digital projects with dependable infrastructure, flexible plans and a team that’s here when you need us.",
+    "currency": "₹"
+  },
+  "collections": {
+    "budget": [
+      {
+        "name": "STARTER",
+        "price": "49",
+        "description": "Perfect for small servers",
+        "ram": "1 GB",
+        "cpu": "50%",
+        "storage": "5 GB"
+      },
+      {
+        "name": "BASIC",
+        "price": "89",
+        "description": "Great for playing with friends",
+        "ram": "2 GB",
+        "cpu": "100%",
+        "storage": "10 GB"
+      },
+      {
+        "name": "PLUS",
+        "price": "129",
+        "description": "More resources for growing servers",
+        "ram": "4 GB",
+        "cpu": "200%",
+        "storage": "15 GB"
+      },
+      {
+        "name": "ADVANCED",
+        "price": "169",
+        "description": "Great for mid-sized servers",
+        "ram": "6 GB",
+        "cpu": "250%",
+        "storage": "20 GB"
+      },
+      {
+        "name": "PRO",
+        "price": "209",
+        "description": "Built for larger communities",
+        "ram": "8 GB",
+        "cpu": "300%",
+        "storage": "30 GB"
+      },
+      {
+        "name": "ELITE",
+        "price": "249",
+        "description": "Powerful performance for serious servers",
+        "ram": "10 GB",
+        "cpu": "350%",
+        "storage": "40 GB"
+      },
+      {
+        "name": "ULTIMATE",
+        "price": "329",
+        "description": "Premium performance for demanding servers",
+        "ram": "12 GB",
+        "cpu": "400%",
+        "storage": "50 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "APEX",
+        "price": "409",
+        "description": "High performance for big communities",
+        "ram": "16 GB",
+        "cpu": "450%",
+        "storage": "60 GB",
+        "extra": "Priority Support"
+      }
+    ],
+    "premium": [
+      {
+        "name": "STARTER",
+        "price": "160",
+        "description": "Perfect for small servers",
+        "ram": "2 GB",
+        "cpu": "100%",
+        "storage": "10 GB"
+      },
+      {
+        "name": "BASIC",
+        "price": "240",
+        "description": "Great for playing with friends",
+        "ram": "4 GB",
+        "cpu": "200%",
+        "storage": "15 GB"
+      },
+      {
+        "name": "PLUS",
+        "price": "320",
+        "description": "More resources for growing servers",
+        "ram": "6 GB",
+        "cpu": "250%",
+        "storage": "20 GB"
+      },
+      {
+        "name": "ADVANCED",
+        "price": "400",
+        "description": "Great for mid-sized servers",
+        "ram": "8 GB",
+        "cpu": "300%",
+        "storage": "30 GB"
+      },
+      {
+        "name": "PRO",
+        "price": "480",
+        "description": "Built for larger communities",
+        "ram": "10 GB",
+        "cpu": "350%",
+        "storage": "40 GB"
+      },
+      {
+        "name": "ELITE",
+        "price": "600",
+        "description": "Powerful hosting for serious servers",
+        "ram": "12 GB",
+        "cpu": "400%",
+        "storage": "50 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "PRIME",
+        "price": "750",
+        "description": "Premium performance for demanding servers",
+        "ram": "16 GB",
+        "cpu": "450%",
+        "storage": "60 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "ULTRA",
+        "price": "900",
+        "description": "High-performance hosting for big networks",
+        "ram": "20 GB",
+        "cpu": "500%",
+        "storage": "70 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "APEX",
+        "price": "1,050",
+        "description": "Top-tier resources for massive networks",
+        "ram": "24 GB",
+        "cpu": "550%",
+        "storage": "80 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "INFINITY",
+        "price": "1,200",
+        "description": "Extreme power for extreme performance",
+        "ram": "28 GB",
+        "cpu": "600%",
+        "storage": "90 GB",
+        "extra": "Priority Support"
+      },
+      {
+        "name": "KRYPTON",
+        "price": "1,300",
+        "description": "Ultra power for ultra performance",
+        "ram": "32 GB",
+        "cpu": "700%",
+        "storage": "100 GB",
+        "extra": "Automated Backups + Priority Support"
+      }
+    ],
+    "intel": [
+      {
+        "name": "8GB Plan",
+        "price": "599",
+        "usd": "$6.49/mo",
+        "ram": "8GB",
+        "disk": "100GB",
+        "cpu": "Intel i9-14900KS / Intel Xeon",
+        "cores": "2"
+      },
+      {
+        "name": "16GB Plan",
+        "price": "899",
+        "usd": "$10.99/mo",
+        "ram": "16GB",
+        "disk": "200GB",
+        "cpu": "Intel i9-14900KS / Intel Xeon",
+        "cores": "4"
+      },
+      {
+        "name": "32GB Plan",
+        "price": "1,699",
+        "usd": "$18.49/mo",
+        "ram": "32GB",
+        "disk": "300GB",
+        "cpu": "Intel i9-14900KS / Intel Xeon",
+        "cores": "8"
+      },
+      {
+        "name": "64GB Plan",
+        "price": "1,999",
+        "usd": "$23.99/mo",
+        "ram": "64GB",
+        "disk": "400GB",
+        "cpu": "Intel i9-14900KS / Intel Xeon",
+        "cores": "12"
+      }
+    ],
+    "amd": [
+      {
+        "name": "8GB Plan",
+        "price": "699",
+        "usd": "$8.49/mo",
+        "ram": "8GB",
+        "disk": "100GB",
+        "cpu": "AMD EPYC 9275F",
+        "cores": "2"
+      },
+      {
+        "name": "16GB Plan",
+        "price": "1,099",
+        "usd": "$11.99/mo",
+        "ram": "16GB",
+        "disk": "200GB",
+        "cpu": "AMD EPYC 9275F",
+        "cores": "4"
+      },
+      {
+        "name": "32GB Plan",
+        "price": "1,999",
+        "usd": "$23.99/mo",
+        "ram": "32GB",
+        "disk": "300GB",
+        "cpu": "AMD EPYC 9275F",
+        "cores": "8"
+      },
+      {
+        "name": "64GB Plan",
+        "price": "2,599",
+        "usd": "$30.99/mo",
+        "ram": "64GB",
+        "disk": "400GB",
+        "cpu": "AMD EPYC 9275F",
+        "cores": "12"
+      }
+    ]
+  },
+  "services": {
+    "minecraft": [
+      {
+        "name": "Proxy",
+        "standard": "49",
+        "custom": ""
+      },
+      {
+        "name": "Lobby / Hub",
+        "standard": "99",
+        "custom": "149"
+      },
+      {
+        "name": "Survival",
+        "standard": "149",
+        "custom": "249"
+      },
+      {
+        "name": "Lifesteal",
+        "standard": "199",
+        "custom": "299"
+      },
+      {
+        "name": "BedWars",
+        "standard": "199",
+        "custom": "299"
+      },
+      {
+        "name": "Duels PvP",
+        "standard": "299",
+        "custom": "399"
+      },
+      {
+        "name": "Box PvP",
+        "standard": "249",
+        "custom": "499"
+      },
+      {
+        "name": "FFA",
+        "standard": "149",
+        "custom": "399"
+      }
+    ],
+    "website": [
+      {
+        "name": "Next.js per page",
+        "price": "100"
+      },
+      {
+        "name": "Complete Next.js",
+        "price": "800"
+      },
+      {
+        "name": "Next.js with database",
+        "price": "1000"
+      },
+      {
+        "name": "React per page",
+        "price": "200"
+      },
+      {
+        "name": "Complete React",
+        "price": "1800"
+      },
+      {
+        "name": "React with database",
+        "price": "2000"
+      },
+      {
+        "name": "PHP per page",
+        "price": "300"
+      },
+      {
+        "name": "Complete PHP",
+        "price": "2500"
+      },
+      {
+        "name": "PHP with database",
+        "price": "3500"
+      },
+      {
+        "name": "Minecraft 2-page template",
+        "price": "199"
+      },
+      {
+        "name": "Minecraft store template",
+        "price": "999"
+      }
+    ],
+    "discord": [
+      {
+        "name": "With web hosting purchase",
+        "price": "50"
+      },
+      {
+        "name": "Discord setup only",
+        "price": "100"
+      }
+    ]
+  },
+  "updatedAt": null
+}
